@@ -6,8 +6,6 @@
 [第２回　統計の基本と用語（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_lecture2.pdf)<br/>
 [第３－４回　プログラミングの基礎、自習（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_lecture3_4.pdf)<br/>
 
-![image](https://github.com/user-attachments/assets/65411927-3982-4dd5-8f0b-b80f1c22e82d)
-
 ### 補足資料
 
 [Googleアカウントとアンケートの作り方（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_sup_google_enquete.pdf)<br/>
