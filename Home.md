@@ -8,7 +8,8 @@
 
 ### 補足資料
 
-[Googleアカウントとアンケートの作り方（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_sup_google_enquete.pdf)<br/>
+[Googleアカウントの作り方（PDF）](https://github.com/nsaku/share/raw/main/sup_google_enquete.pdf)<br/>
+[Googleアンケートの作り方と公開方法（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_sup_google_enquete.pdf)<br/>
 [Excelの基本操作（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_sup_excel_basic_use.pdf)<br/>
 [Pythonで平均値計算（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_sup_paiza_python.pdf)<br/>
 
