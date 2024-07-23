@@ -60,7 +60,7 @@
 
 # 主要なサイト
 
-[リンク公開用（要PW）](http://nozomu.sakura.ne.jp/kait2023/)<br/>
+[リンク公開用（要PW）](http://sakura-kagaku.net/kait/2024/)<br/>
 
 [Google](https://google.co.jp)<br/>
 [paiza.io](https://paiza.io/ja)<br/>
