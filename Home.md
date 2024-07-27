@@ -2,7 +2,7 @@
 
 ## 1日目（7月29日）：データの見える化、統計の基本
 
-[第１回　ガイダンス、データの見える化（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_lecture1.pdf)<br/>
+[第１回　ガイダンス、データの見える化、相関（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_lecture1.pdf)<br/>
 [第２回　統計の基本、平均値の推定（中心極限定理と分布）（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_lecture2.pdf)<br/>
 第３回　自習（課題検討）<br/>
 
@@ -11,7 +11,9 @@
 [Googleアカウントの作り方（PDF）](https://github.com/nsaku/share/raw/main/sup_google_enquete.pdf)<br/>
 [Googleアンケートの作り方と公開方法（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_sup_google_enquete.pdf)<br/>
 [Excelの基本操作（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_sup_excel_basic_use.pdf)<br/>
-[Pythonで平均値計算（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_sup_paiza_python.pdf)<br/>
+[Excelで都道府県ランキングのデータを加工する（PDF）](https://github.com/nsaku/kait2023/raw/main/230803_sup_todoran_format.pdf)<br/>
+[Excelで散布図を描く（PDF）](https://github.com/nsaku/kait2023/raw/main/230803_sup_excel_scatter.pdf)<br/>
+[Excelで都道府県ランキングのデータを加工している例。散布図と相関係数の計算（Excel）](https://github.com/nsaku/kait2023/raw/main/230803_todoran.xlsx)<br/>
 
 ### データ
 
@@ -29,6 +31,7 @@
 
 [Excelで分布を描く（PDF）](https://github.com/nsaku/kait2023/raw/main/230802_sup_excel_dist.pdf)<br/>
 [検定・分布のExcel計算例（Excel）](https://github.com/nsaku/kait2023/raw/main/230802_kentei_bunpu.xlsx)<br/>
+[Pythonで平均値計算（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_sup_paiza_python.pdf)<br/>
 
 ## 3日目 (7月31日）：検定、分散分析、多変量解析の雰囲気
 
@@ -40,15 +43,13 @@
 ### 資料
 
 [分散分析計算用Excel（Excel）](https://github.com/nsaku/kait2023/raw/main/230803_anova.xlsx)<br/>
-[Excelで都道府県ランキングのデータを加工する（PDF）](https://github.com/nsaku/kait2023/raw/main/230803_sup_todoran_format.pdf)<br/>
-[Excelで散布図を描く（PDF）](https://github.com/nsaku/kait2023/raw/main/230803_sup_excel_scatter.pdf)<br/>
-[Excelで都道府県ランキングのデータを加工している例。散布図と相関係数の計算（Excel）](https://github.com/nsaku/kait2023/raw/main/230803_todoran.xlsx)<br/>
 [（参考）MetaboAnalystによる多変量解析（PDF）](https://github.com/nsaku/kait2023/raw/main/230803_sup_metaboanalyst.pdf)<br/>
 
 ### データ
 
+<!--
 [お好みアンケート集計結果（zipファイル、要PW）MetaboAnalysit用のcsvファイルも](https://github.com/nsaku/kait2023/raw/main/230803_data_okonomi.zip)<br/>
-<!-- [複数選択のアンケート結果をばらすPythonプログラム（zipファイル、要PW）](https://github.com/nsaku/kait2022/raw/master/220804_convert.zip)<br/> -->
+ [複数選択のアンケート結果をばらすPythonプログラム（zipファイル、要PW）](https://github.com/nsaku/kait2022/raw/master/220804_convert.zip)<br/> -->
 
 
 ## 4日目 (8月1日）：補足、発表会
@@ -67,7 +68,6 @@
 [リンク公開用（要PW）](http://sakura-kagaku.net/kait/2024/)<br/>
 
 [Google](https://google.co.jp)<br/>
-[paiza.io](https://paiza.io/ja)<br/>
 [MetaboAnalyst PCAやPLS](https://www.metaboanalyst.ca/)<br/>
 
 ## 統計サイト
@@ -78,3 +78,7 @@
 [FAO](http://www.fao.org/home/en/)<br/>
 [FAOの統計サイト](https://www.fao.org/faostat/en/)<br/>
 [WHO](https://www.who.int/)<br/>
+
+## 動画教材
+[3brown 1blue Japan](https://www.youtube.com/@3Blue1BrownJapan)<br/>
+
