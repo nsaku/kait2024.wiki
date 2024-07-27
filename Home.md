@@ -1,10 +1,10 @@
 # 2024年度 講義資料
 
-## 1日目（7月29日）：データの見える化
+## 1日目（7月29日）：データの見える化、統計の基本
 
 [第１回　ガイダンス、データの見える化（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_lecture1.pdf)<br/>
-[第２回　統計の基本と用語（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_lecture2.pdf)<br/>
-[第３－４回　プログラミングの基礎、自習（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_lecture3_4.pdf)<br/>
+[第２回　統計の基本、平均値の推定（中心極限定理と分布）（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_lecture2.pdf)<br/>
+第３回　自習（課題検討）<br/>
 
 ### 補足資料
 
@@ -19,20 +19,23 @@
 [身長データ、基本統計量を計算したもの(要PW)](https://github.com/nsaku/kait2023/raw/main/230801_data_shincho_kihon.zip)<br/>
 [統計に対するイメージ(要PW)](https://github.com/nsaku/kait2023/raw/main/230801_data_toukei_image.zip)<br/>
 
-## 2日目 (7月30日）：検定のこれだけは
+## 2日目 (7月30日）：確率分布の使い方、プログラミング
 
-[第５回　区間推定、分布とその使い方（PDF）](https://github.com/nsaku/kait2023/raw/main/230802_lecture5.pdf)<br/>
-[第６回　t検定（PDF）](https://github.com/nsaku/kait2023/raw/main/230802_lecture6.pdf)<br/>
-[第７－８回　検定で注意すること、自習（PDF）](https://github.com/nsaku/kait2023/raw/main/230802_lecture7_8.pdf)<br/>
+[第４回　区間推定、確率分布とその使い方（PDF）](https://github.com/nsaku/kait2023/raw/main/230802_lecture5.pdf)<br/>
+[第５回　プログラミングの基礎（PDF）](https://github.com/nsaku/kait2023/raw/main/230802_lecture6.pdf)<br/>
+第６回　自習（課題検討）<br/>
 
 ### 資料
 
 [Excelで分布を描く（PDF）](https://github.com/nsaku/kait2023/raw/main/230802_sup_excel_dist.pdf)<br/>
 [検定・分布のExcel計算例（Excel）](https://github.com/nsaku/kait2023/raw/main/230802_kentei_bunpu.xlsx)<br/>
 
-## 3日目 (7月31日）：分散分析と多変量解析の雰囲気
+## 3日目 (7月31日）：検定、分散分析、多変量解析の雰囲気
 
-[第９－１２回　分散分析、相関、主成分分析、他の多変量解析（PDF）](https://github.com/nsaku/kait2023/raw/main/230803_lecture9-12.pdf)<br/>
+[第７回　t検定、検定で注意すること（PDF）]()<br/>
+[第８回　分布の仲間と分散分析（PDF）](https://github.com/nsaku/kait2023/raw/main/230803_lecture9-12.pdf)<br/>
+[第９回　多変量解析、主成分分析（PDF）]()<br/>
+第１０回　自習（課題検討）<br/>
 
 ### 資料
 
@@ -50,14 +53,14 @@
 
 ## 4日目 (8月1日）：補足、発表会
 
-[第１３－１５回　補足、発表会（PDF）](https://github.com/nsaku/kait2023/raw/main/230804_lecture13-15.pdf)<br/>
+第１１回　主成分分析やデータ解析の例<br/>
+第１２回　授業のまとめ<br/>
+第１３回　自習（課題検討、発表準備）<br/>
+第１４回　発表会<br/>
 
-お疲れさまでした！<br/>
-
-[各班の発表会スライド（zipファイル14.8 MB、要PW）](https://github.com/nsaku/kait2023/raw/main/230804_happyoukai.zip)<br/>
-[（補足）Excelピボットテーブルの作り方](https://excel-kaikei.com/kowaza011/)
-
-
+<!--
+[各班の発表会スライド（zipファイル** MB、要PW）]()<br/>
+-->
 
 # 主要なサイト
 
