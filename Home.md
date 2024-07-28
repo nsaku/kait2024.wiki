@@ -8,8 +8,7 @@
 
 ### 補足資料
 
-[Googleアカウントの作り方（PDF）](https://github.com/nsaku/share/raw/main/sup_google_enquete.pdf)<br/>
-[Googleアンケートの作り方と公開方法（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_sup_google_enquete.pdf)<br/>
+[Googleアカウントとアンケートの作り方、公開方法（PDF）](https://github.com/nsaku/kait2024/raw/main/sup_google_account-enquete.pdf)<br/>
 [Excelの基本操作（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_sup_excel_basic_use.pdf)<br/>
 [Excelで都道府県ランキングのデータを加工する（PDF）](https://github.com/nsaku/kait2023/raw/main/230803_sup_todoran_format.pdf)<br/>
 [Excelで散布図を描く（PDF）](https://github.com/nsaku/kait2023/raw/main/230803_sup_excel_scatter.pdf)<br/>
@@ -19,7 +18,9 @@
 
 [身長データ(要PW)](https://github.com/nsaku/kait2023/raw/main/230801_data_shincho.zip)<br/>
 [身長データ、基本統計量を計算したもの(要PW)](https://github.com/nsaku/kait2023/raw/main/230801_data_shincho_kihon.zip)<br/>
+<!--
 [統計に対するイメージ(要PW)](https://github.com/nsaku/kait2023/raw/main/230801_data_toukei_image.zip)<br/>
+-->
 
 ## 2日目 (7月30日）：確率分布の使い方、プログラミング
 
