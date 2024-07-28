@@ -10,16 +10,11 @@
 
 ### 補足資料
 
-[Googleアカウントとアンケートの作り方、公開方法（PDF）](https://github.com/nsaku/kait2024/raw/main/sup_google_account-enquete.pdf)<br/>
-[Excelの基本操作（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_sup_excel_basic_use.pdf)<br/>
-[Excelで都道府県ランキングのデータを加工する（PDF）](https://github.com/nsaku/kait2023/raw/main/230803_sup_todoran_format.pdf)<br/>
-[Excelで散布図を描く（PDF）](https://github.com/nsaku/kait2023/raw/main/230803_sup_excel_scatter.pdf)<br/>
-[Excelで都道府県ランキングのデータを加工している例。散布図と相関係数の計算（Excel）](https://github.com/nsaku/kait2023/raw/main/230803_todoran.xlsx)<br/>
+[Googleアカウントとアンケートの作り方、公開方法（PDF）](https://github.com/nsaku/kait2024/raw/main/240729_sup_google_account-enquete.pdf)<br/>
+[Excelの操作（PDF）](https://github.com/nsaku/kait2024/raw/main/sup_excel_basic.pdf)<br/>
+[Excelで都道府県ランキングの加工（Excel）](https://github.com/nsaku/kait2024/raw/main/240729_todoran.xlsx)<br/>
+[例題　Excelでグラフ描画、基本計算（Excel）](https://github.com/nsaku/kait2024/raw/main/exercise1_graph_calc.xlsx)<br/>
 
-### データ
-
-[身長データ(要PW)](https://github.com/nsaku/kait2023/raw/main/230801_data_shincho.zip)<br/>
-[身長データ、基本統計量を計算したもの(要PW)](https://github.com/nsaku/kait2023/raw/main/230801_data_shincho_kihon.zip)<br/>
 <!--
 [統計に対するイメージ(要PW)](https://github.com/nsaku/kait2023/raw/main/230801_data_toukei_image.zip)<br/>
 -->
@@ -32,9 +27,8 @@
 
 ### 資料
 
-[Excelで分布を描く（PDF）](https://github.com/nsaku/kait2023/raw/main/230802_sup_excel_dist.pdf)<br/>
-[検定・分布のExcel計算例（Excel）](https://github.com/nsaku/kait2023/raw/main/230802_kentei_bunpu.xlsx)<br/>
-[Pythonで平均値計算（PDF）](https://github.com/nsaku/kait2023/raw/main/230801_sup_paiza_python.pdf)<br/>
+[検定・分布のExcel計算例（Excel）](https://github.com/nsaku/kait2024/raw/main/240730_bunpu_kentei.xlsx)<br/>
+[Google ColaboratoryでPython（PDF）](https://github.com/nsaku/kait2024/raw/main/sup_python_colab.pdf)<br/>
 
 ## 3日目 (7月31日）：検定、分散分析、多変量解析の雰囲気
 
@@ -45,7 +39,7 @@
 
 ### 資料
 
-[分散分析計算用Excel（Excel）](https://github.com/nsaku/kait2023/raw/main/230803_anova.xlsx)<br/>
+[分散分析、カイ二乗検定計算用Excel（Excel）](https://github.com/nsaku/kait2023/raw/main/240731_anova_chi-squared.xlsx)<br/>
 [（参考）MetaboAnalystによる多変量解析（PDF）](https://github.com/nsaku/kait2023/raw/main/230803_sup_metaboanalyst.pdf)<br/>
 
 ### データ
