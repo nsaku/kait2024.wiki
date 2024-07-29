@@ -17,7 +17,7 @@
 
 ### データ
 
-[身長データとヒストグラム（要PW, ZIP）](https://github.com/nsaku/kait2024/raw/main/240729_shincho_data.zip)<br/>
+[身長データとヒストグラム、統計に関するイメージとパレート図（要PW, ZIP）](https://github.com/nsaku/kait2024/raw/main/240729_enquete_data.zip)<br/>
 
 <!--
 [統計に対するイメージ(要PW)](https://github.com/nsaku/kait2023/raw/main/230801_data_toukei_image.zip)<br/>
