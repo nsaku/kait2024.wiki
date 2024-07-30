@@ -48,7 +48,7 @@
 
 ### データ
 
-[お好みアンケート集計結果（要PW、zip）](https://github.com/nsaku/kait2024/raw/main/240731_okonomi_kekka.zip)<br/>
+[お好みアンケート集計結果（要PW、ZIP）](https://github.com/nsaku/kait2024/raw/main/240731_okonomi_kekka.zip)<br/>
 
 ## 4日目 (8月1日）：補足、発表会
 
