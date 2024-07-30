@@ -48,10 +48,7 @@
 
 ### データ
 
-<!--
-[お好みアンケート集計結果（zipファイル、要PW）MetaboAnalysit用のcsvファイルも](https://github.com/nsaku/kait2023/raw/main/230803_data_okonomi.zip)<br/>
- [複数選択のアンケート結果をばらすPythonプログラム（zipファイル、要PW）](https://github.com/nsaku/kait2022/raw/master/220804_convert.zip)<br/> -->
-
+[お好みアンケート集計結果（要PW、zip）](https://github.com/nsaku/kait2024/raw/main/240731_okonomi_kekka.zip)<br/>
 
 ## 4日目 (8月1日）：補足、発表会
 
