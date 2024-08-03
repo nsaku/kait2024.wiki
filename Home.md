@@ -59,9 +59,7 @@
 第１３回　自習（課題検討、発表準備）<br/>
 第１４回　発表会<br/>
 
-<!--
-[各班の発表会スライド（zipファイル** MB、要PW）]()<br/>
--->
+[各班の発表会スライド（要PW、ZIP 8.76 MB）](https://github.com/nsaku/kait2024/raw/main/240801_happyou.zip)<br/>
 
 # 主要なサイト
 
